@@ -1,0 +1,64 @@
+--- cli/exec/up.R.orig	2026-04-05 16:47:36.251584504 +0200
++++ cli/exec/up.R	2026-04-05 16:47:50.922309888 +0200
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env Rscript
++#!/usr/bin/Rscript
+ 
+ ## To get the async package:
+ ## source("https://install-github.me/r-lib/async")
+--- cli/exec/outdated.R.orig	2026-04-05 16:47:36.244853968 +0200
++++ cli/exec/outdated.R	2026-04-05 16:47:50.914794113 +0200
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env Rscript
++#!/usr/bin/Rscript
+ 
+ ## To get the pkgcache package:
+ ## source("https://install-github.me/r-lib/pkgcache")
+--- cli/exec/search.R.orig	2026-04-05 16:47:36.248228099 +0200
++++ cli/exec/search.R	2026-04-05 16:47:50.918627147 +0200
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env Rscript
++#!/usr/bin/Rscript
+ 
+ setup_app <- function() {
+   theme <- list(
+--- cli/exec/news.R.orig	2026-04-05 16:47:36.240611606 +0200
++++ cli/exec/news.R	2026-04-05 16:47:50.911129255 +0200
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env Rscript
++#!/usr/bin/Rscript
+ 
+ setup_app <- function() {
+   theme <- list(
+--- cli/inst/examples/apps/up.R.orig	2026-04-05 16:47:36.265106710 +0200
++++ cli/inst/examples/apps/up.R	2026-04-05 16:47:50.937289138 +0200
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env Rscript
++#!/usr/bin/Rscript
+ 
+ ## To get the async package:
+ ## source("https://install-github.me/r-lib/async")
+--- cli/inst/examples/apps/outdated.R.orig	2026-04-05 16:47:36.258291295 +0200
++++ cli/inst/examples/apps/outdated.R	2026-04-05 16:47:50.929672350 +0200
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env Rscript
++#!/usr/bin/Rscript
+ 
+ ## To get the pkgcache package:
+ ## source("https://install-github.me/r-lib/pkgcache")
+--- cli/inst/examples/apps/search.R.orig	2026-04-05 16:47:36.261633872 +0200
++++ cli/inst/examples/apps/search.R	2026-04-05 16:47:50.933419875 +0200
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env Rscript
++#!/usr/bin/Rscript
+ 
+ setup_app <- function() {
+   theme <- list(
+--- cli/inst/examples/apps/news.R.orig	2026-04-05 16:47:36.254814388 +0200
++++ cli/inst/examples/apps/news.R	2026-04-05 16:47:50.925812729 +0200
+@@ -1,4 +1,4 @@
+-#! /usr/bin/env Rscript
++#!/usr/bin/Rscript
+ 
+ setup_app <- function() {
+   theme <- list(
